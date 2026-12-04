@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adewole Conde — Software Engineer</title>
+  <meta name="description" content="Adewole Conde is a backend-focused software engineer working in Python and TypeScript: APIs, databases and the tests that keep them honest.">
+  <meta name="theme-color" content="#2a2724">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Apply a saved theme choice before first paint, so the page never flashes the wrong one. -->
+  <script>
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+    // Trial look: add ?look=mono to the address to see the dark monospace version.
+    if (/[?&]look=mono\b/.test(location.search)) document.documentElement.dataset.look = "mono";
+  </script>
+</head>
+<body>
+  <a class="skip" href="#intro">Skip to content</a>
+
+  <!-- Rail: the page's spine. Shows where you are; each numeral jumps to a chapter. -->
+  <header class="rail">
+    <a class="rail__mark" href="#top" aria-label="Adewole Conde, back to top">AC</a>
+    <nav class="rail__nav" aria-label="Chapters">
+      <a href="#intro" data-spy="intro"><span>I</span><em>Intro</em></a>
+      <a href="#work" data-spy="work"><span>II</span><em>Work</em></a>
+      <a href="#practice" data-spy="practice"><span>III</span><em>Practice</em></a>
+      <a href="#experience" data-spy="experience"><span>IV</span><em>Experience</em></a>
+      <a href="#education" data-spy="education"><span>V</span><em>Education</em></a>
+      <a href="#contact" data-spy="contact"><span>VI</span><em>Contact</em></a>
+    </nav>
+    <div class="rail__foot">
+      <button class="rail__theme" id="theme" type="button" aria-label="Dark theme" aria-pressed="false"><span></span></button>
+      <p class="rail__meta">Folio — 2026</p>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ───────────── Cover ───────────── -->
+    <section class="cover" aria-label="Cover">
+      <h1 class="cover__name">
+        <span class="line"><span>Adewole</span></span>
+        <span class="line"><span>Conde</span></span>
+      </h1>
+
+      <p class="cover__lede">
+        Software engineer, backend first. APIs, data and the systems behind them,
+        in Python and TypeScript.
+      </p>
+
+      <dl class="cover__facts">
+        <div>
+          <dt>Based in</dt>
+          <dd>Nigeria<br><span id="clock" data-tz="Africa/Lagos">WAT (GMT+1)</span></dd>
+        </div>
+        <div>
+          <dt>Status</dt>
+          <dd><span class="dot" aria-hidden="true"></span>Open to new work</dd>
+        </div>
+        <div class="cover__scroll">
+          <a href="#intro">Begin <span aria-hidden="true">↓</span></a>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ───────────── I · Intro ───────────── -->
+    <section class="chapter" id="intro">
+      <header class="chapter__head">
+        <p class="chapter__no">Chapter I</p>
+        <p class="chapter__label">Intro</p>
+      </header>
+      <div class="chapter__body">
+        <ol class="creed">
+          <li>
+            <span class="creed__rule">Make it make sense.</span>
+            <span class="creed__gloss">Start from how the business actually works. Model the data before the endpoints, name things for what they are, and write the reasoning down so nobody has to guess it later.</span>
+          </li>
+          <li>
+            <span class="creed__rule">Make it work.</span>
+            <span class="creed__gloss">Tests before trust. Behaviour that holds up with real users and real edge cases, and runs the same on every machine.</span>
+          </li>
+          <li>
+            <span class="creed__rule"><i>Give it character.</i></span>
+            <span class="creed__gloss">Decide things on purpose, down to the details, so the result feels considered rather than assembled from defaults.</span>
+          </li>
+        </ol>
+        <div class="intro__cols">
+          <p>
+            I'm Adewole, a software engineer working mostly on the backend: REST and
+            GraphQL APIs, relational schemas, authentication, and the test suites
+            around them. I like knowing how things work, and I build so the next
+            person can know too.
+          </p>
+          <p>
+            I came to software from quality assurance, and it shows. I write the
+            tests, document the system, and would rather explain a trade-off than
+            hide it. I also care how the result looks and feels, and I take on
+            independent work for clients alongside my main role.
+          </p>
+        </div>
+        <section class="now" aria-labelledby="now-title">
+          <h2 class="now__title" id="now-title">Currently</h2>
+          <dl>
+            <div><dt>Working</dt><dd>Backend Developer at Back2School, Berlin</dd></div>
+            <div><dt>Building</dt><dd>Client software with Mechanic Labs, the studio I co-founded</dd></div>
+            <div><dt>Stack</dt><dd>Python and TypeScript, NestJS and FastAPI, PostgreSQL</dd></div>
+            <div><dt>Open to</dt><dd>Backend roles and client projects</dd></div>
+          </dl>
+        </section>
+        <dl class="figures">
+          <div>
+            <dd>90%+</dd>
+            <dt>Automated test coverage on critical backend services at Back2School</dt>
+          </div>
+          <div>
+            <dd>15 → 3%</dd>
+            <dt>Product defect rate, brought down as a quality assurance analyst</dt>
+          </div>
+          <div>
+            <dd>20%</dd>
+            <dt>Process efficiency gained from the quality-control standards I introduced</dt>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ───────────── II · Work ───────────── -->
+    <section class="chapter" id="work">
+      <header class="chapter__head">
+        <p class="chapter__no">Chapter II</p>
+        <p class="chapter__label">Selected work</p>
+      </header>
+      <div class="chapter__body">
+        <ol class="index">
+          <li>
+            <div class="index__row">
+              <span class="index__no">01</span>
+              <span class="index__main">
+                <span class="index__title">Back2School</span>
+                <span class="index__desc">Backend services for a Berlin company: REST and GraphQL APIs in NestJS on PostgreSQL, with payments, SSO, role-based access and rate limiting, held at over 90% test coverage.</span>
+              </span>
+              <span class="index__kind">Product · Backend</span>
+              <span class="index__year">Since 2025</span>
+              <span class="index__go" aria-hidden="true"></span>
+            </div>
+          </li>
+          <li>
+            <div class="index__row">
+              <span class="index__no">02</span>
+              <span class="index__main">
+                <span class="index__title">Mechanic Labs</span>
+                <span class="index__desc">A software studio I co-founded. Websites, internal tools and business systems shaped around how a business actually works, for clients in Nigeria and abroad.</span>
+              </span>
+              <span class="index__kind">Studio · Co-founder</span>
+              <span class="index__year">Since 2025</span>
+              <span class="index__go" aria-hidden="true"></span>
+            </div>
+            <!-- Client projects delivered through the studio, collapsed by default -->
+            <details class="index__more">
+              <summary>Client projects <span class="index__count">2</span></summary>
+            <ol class="index__sub" aria-label="Mechanic Labs client projects">
+              <li>
+                <a class="index__row" href="https://denewdawn.ng" rel="noopener">
+                  <span class="index__main">
+                    <span class="index__no">02.1</span>
+                    <span class="index__title">De New Dawn</span>
+                    <span class="index__desc">A website for a hotel and lounge near Ile-Ife, built around the booking decision: three room tiers with real rates, amenities, a gallery, and direct booking by phone and WhatsApp.</span>
+                  </span>
+                  <span class="index__kind">Client · Hospitality</span>
+                  <span class="index__year">Live site</span>
+                  <span class="index__go" aria-hidden="true">↗</span>
+                  <img class="index__shot" src="assets/de-new-dawn.jpg" width="1440" height="900" loading="lazy"
+                       alt="De New Dawn Hotel &amp; Lounge homepage, as it looks live at denewdawn.ng">
+                </a>
+              </li>
+              <li>
+                <div class="index__row">
+                  <span class="index__main">
+                    <span class="index__no">02.2</span>
+                    <span class="index__title">Footwear retailer</span>
+                    <span class="index__desc">A complete online store for an independent footwear brand, from first browse to delivery: categories, product pages, quick-add cart, online payments and customer reviews.</span>
+                  </span>
+                  <span class="index__kind">Client · E-commerce</span>
+                  <span class="index__year">Anonymised</span>
+                  <span class="index__go" aria-hidden="true"></span>
+                </div>
+              </li>
+            </ol>
+            </details>
+          </li>
+        </ol>
+        <p class="note">Employer code is private, and one client is shown without a name at their request. Ask and I'll walk you through either.</p>
+      </div>
+    </section>
+
+    <!-- ───────────── III · Practice ───────────── -->
+    <section class="chapter" id="practice">
+      <header class="chapter__head">
+        <p class="chapter__no">Chapter III</p>
+        <p class="chapter__label">Practice</p>
+      </header>
+      <div class="chapter__body">
+        <h2 class="statement">Engineering first. Design and independent work alongside it.</h2>
+        <ol class="practice">
+          <li>
+            <span class="practice__no">01</span>
+            <h3>Software engineering</h3>
+            <div>
+              <p>The main thing. API design, relational data models, authentication and third-party integrations, written test-first and containerised so they run the same everywhere.</p>
+              <p class="tags">Python · TypeScript · NestJS · FastAPI · Express · PostgreSQL · MongoDB · Redis · Docker</p>
+            </div>
+          </li>
+          <li>
+            <span class="practice__no">02</span>
+            <h3>Design</h3>
+            <div>
+              <p>Typography, hierarchy and layout for the things I build. Enough to make an interface clear and give it an identity, without decoration for its own sake.</p>
+            </div>
+          </li>
+          <li>
+            <span class="practice__no">03</span>
+            <h3>Independent work</h3>
+            <div>
+              <p>Software for clients, through Mechanic Labs, the studio I co-founded, and freelance. Taken from requirements to working product, and documented so it can be handed over: architecture, endpoints, setup and deployment.</p>
+              <p class="tags">Websites · E-commerce · Backend features · Technical documentation</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────────── IV · Experience ───────────── -->
+    <section class="chapter" id="experience">
+      <header class="chapter__head">
+        <p class="chapter__no">Chapter IV</p>
+        <p class="chapter__label">Experience</p>
+      </header>
+      <div class="chapter__body">
+        <table class="ledger">
+          <thead>
+            <tr><th scope="col">Period</th><th scope="col">Role</th><th scope="col">Where</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>2025 — Now</td><td>Backend Developer</td><td>Back2School · Berlin</td></tr>
+            <tr><td>2024 — Now</td><td>Freelance Developer</td><td>MyDevConnect · United Kingdom</td></tr>
+            <tr><td>2020 — Now</td><td>Search Engine Evaluator</td><td>Appen · Australia</td></tr>
+            <tr><td>2019 — 2022</td><td>Quality Assurance Analyst</td><td>SEEMS Nigeria · Lagos</td></tr>
+            <tr><td>2016 — 2019</td><td>Project Liaison Officer</td><td>SEEMS Nigeria · Lagos</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ───────────── V · Education ───────────── -->
+    <section class="chapter" id="education">
+      <header class="chapter__head">
+        <p class="chapter__no">Chapter V</p>
+        <p class="chapter__label">Education &amp; certification</p>
+      </header>
+      <div class="chapter__body">
+        <table class="ledger ledger--two">
+          <thead>
+            <tr><th scope="col">Qualification</th><th scope="col">Where</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Software Engineering, Backend</td><td>ALX · Certificate</td></tr>
+            <tr><td>Soft-Skills Training</td><td>Jobberman Nigeria · Certificate</td></tr>
+            <tr><td>B.Sc Microbiology</td><td>University of Lagos · Degree</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Languages: English (native), Yoruba (fluent), French (conversational).</p>
+      </div>
+    </section>
+
+    <!-- ───────────── V · Contact ───────────── -->
+    <section class="colophon" id="contact">
+      <header class="chapter__head">
+        <p class="chapter__no">Chapter VI</p>
+        <p class="chapter__label">Contact</p>
+      </header>
+      <div class="chapter__body">
+        <p class="colophon__ask">Have something that needs building properly?</p>
+        <button class="colophon__open" id="open-form" type="button">Write to me <span aria-hidden="true">→</span></button>
+        <ul class="colophon__links">
+          <li><a href="mailto:dewoleconde@googlemail.com">Email</a></li>
+          <li><a href="https://github.com/phatboislym" rel="noopener">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/dewoleconde" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+      <footer class="colophon__foot">
+        <p>© 2026 Adewole Conde</p>
+        <p>Set in Instrument Serif, Geist and JetBrains Mono. Hand-written HTML and CSS, no framework, no tracking.</p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Contact form. With no data-endpoint it opens the visitor's email app with the
+       message filled in. Put a form-service URL in data-endpoint to send directly instead. -->
+  <dialog class="form" id="contact-form" aria-labelledby="form-title">
+    <form method="dialog" data-to="dewoleconde@googlemail.com" data-endpoint="" novalidate>
+      <header class="form__head">
+        <h2 id="form-title">Write to me</h2>
+        <button class="form__close" type="button" value="cancel" aria-label="Close">Close</button>
+      </header>
+      <label class="form__field">
+        <span>Your name</span>
+        <input name="name" type="text" autocomplete="name" required>
+      </label>
+      <label class="form__field">
+        <span>Your email</span>
+        <input name="email" type="email" autocomplete="email" required>
+      </label>
+      <label class="form__field">
+        <span>What needs building?</span>
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <p class="form__status" role="status" aria-live="polite"></p>
+      <footer class="form__foot">
+        <button class="form__send" type="submit">Send message <span aria-hidden="true">→</span></button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
