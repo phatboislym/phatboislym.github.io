@@ -4,11 +4,12 @@
    ───────────────────────────────────────────── */
 
 :root {
-  /* ink surface: cover, rail, contact */
-  --ink-bg: #2a2724;
-  --ink-fg: #f3eee8;
-  --ink-muted: #a89f95;
-  --ink-rule: rgba(243, 238, 232, 0.16);
+  /* ink surface: cover, rail, contact. In light it is a deeper paper,
+     so it still sets those parts apart; in dark it is the warm charcoal. */
+  --ink-bg: #e6dfd5;
+  --ink-fg: #2a2724;
+  --ink-muted: #6e665c;
+  --ink-rule: rgba(42, 39, 36, 0.16);
 
   /* paper surface: chapters */
   --bg: #f3eee8;
@@ -31,6 +32,10 @@
    (main.js sets data-theme on <html>). Keep the two blocks identical. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
+    --ink-bg: #2a2724;
+    --ink-fg: #f3eee8;
+    --ink-muted: #a89f95;
+    --ink-rule: rgba(243, 238, 232, 0.16);
     --bg: #1d1b19;
     --fg: #ece6de;
     --muted: #9c948a;
@@ -39,6 +44,10 @@
   }
 }
 :root[data-theme="dark"] {
+  --ink-bg: #2a2724;
+  --ink-fg: #f3eee8;
+  --ink-muted: #a89f95;
+  --ink-rule: rgba(243, 238, 232, 0.16);
   --bg: #1d1b19;
   --fg: #ece6de;
   --muted: #9c948a;
@@ -513,6 +522,10 @@ a.index__row:hover .index__go, a.index__row:focus-visible .index__go { color: va
   letter-spacing: -0.07em; text-transform: lowercase; margin-left: 0;
 }
 [data-look="mono"] .cover__name .line:last-child > span::after {   /* terminal cursor */
+  --ink-bg: #e9e9e7;
+  --ink-fg: #121212;
+  --ink-muted: #6b6b6b;
+  --ink-rule: rgba(0, 0, 0, 0.13);
   content: ""; display: inline-block; width: 0.42em; height: 0.82em;
   margin-left: 0.14em; translate: 0 0.06em;
   background: currentColor; animation: blink 1.1s steps(1) infinite;
