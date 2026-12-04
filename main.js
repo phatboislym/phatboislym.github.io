@@ -16,6 +16,26 @@ if (themeBtn) {
     sync();
   });
   systemDark.addEventListener("change", sync);
+  themeBtn.addEventListener("look-change", sync); // mono defaults to dark
+  sync();
+}
+
+// 0b. Look toggle: mono (default) or editorial (serif). Saved like the theme.
+const lookBtn = document.getElementById("look");
+if (lookBtn) {
+  const root = document.documentElement;
+  const sync = () => lookBtn.setAttribute("aria-pressed", String(root.dataset.look === "mono"));
+  lookBtn.addEventListener("click", () => {
+    const next = root.dataset.look === "mono" ? "editorial" : "mono";
+    if (next === "mono") root.dataset.look = "mono";
+    else delete root.dataset.look;
+    try { localStorage.setItem("look", next); } catch {}
+    // Drop ?look= so a reload keeps the visitor's choice.
+    const url = new URL(location.href);
+    if (url.searchParams.has("look")) { url.searchParams.delete("look"); history.replaceState(null, "", url); }
+    sync();
+    themeBtn?.dispatchEvent(new Event("look-change"));
+  });
   sync();
 }
 

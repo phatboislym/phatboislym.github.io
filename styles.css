@@ -140,6 +140,17 @@ a { color: inherit; text-decoration: none; }
 }
 .rail__theme[aria-pressed="true"] span { rotate: 180deg; }
 
+/* Look toggle: "Aa" set in the current look's display face (serif or mono). */
+.rail__look {
+  display: grid; place-items: center;
+  width: 2.25rem; height: 2.25rem; padding: 0;
+  background: none; border: 0; cursor: pointer; color: var(--ink-muted);
+  font: 400 1.0625rem/1 var(--serif); letter-spacing: 0;
+  transition: color 0.2s;
+}
+.rail__look:hover { color: var(--ink-fg); }
+[data-look="mono"] .rail__look { font: 500 0.75rem/1 var(--mono); letter-spacing: -0.02em; }
+
 .rail__meta {
   writing-mode: vertical-rl; rotate: 180deg;
   font: 400 0.625rem/1 var(--mono); text-transform: uppercase; letter-spacing: 0.14em;
@@ -434,7 +445,7 @@ a.index__row:hover .index__go, a.index__row:focus-visible .index__go { color: va
     border-right: 0; border-bottom: 1px solid var(--ink-rule);
   }
   .rail__nav { flex-direction: row; gap: 0; margin-left: auto; }
-  .rail__foot { margin-left: 0.25rem; }
+  .rail__foot { margin-left: 0.25rem; flex-direction: row; gap: 0; }
   .rail__nav a { width: 2.2rem; height: 3rem; }
   .rail__nav a::before { left: 50%; top: auto; bottom: 0; width: 1px; height: 0.35rem; translate: -50% 0; }
   .rail__nav a[aria-current="true"]::before { width: 1px; height: 0.8rem; }
@@ -489,8 +500,9 @@ a.index__row:hover .index__go, a.index__row:focus-visible .index__go { color: va
 }
 
 /* ─────────────────────────────────────────────
-   TRIAL LOOK: dark monospace (after timidan.xyz)
-   Open the site with ?look=mono to see it. Same layout and content;
+   DEFAULT LOOK: dark monospace (after timidan.xyz)
+   index.html sets data-look="mono" unless the visitor picked editorial with
+   the "Aa" rail toggle (or ?look=editorial). Same layout and content;
    only type and palette change. Delete this whole block to drop the trial.
    ───────────────────────────────────────────── */
 
