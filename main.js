@@ -125,9 +125,9 @@ if (dialog && opener && typeof dialog.showModal === "function") {
       });
       if (!res.ok) throw new Error(String(res.status));
       form.reset();
-      status.textContent = "Sent. I'll reply by email.";
+      status.textContent = "Sent. I’ll reply by email.";
     } catch {
-      status.textContent = "That didn't send. Use the Email link instead.";
+      status.textContent = "That didn’t send. Use the Email link instead.";
     } finally {
       send.disabled = false;
     }
