@@ -40,7 +40,6 @@
     <div class="rail__foot">
       <button class="rail__look" id="look" type="button" aria-label="Monospace look" aria-pressed="true">Aa</button>
       <button class="rail__theme" id="theme" type="button" aria-label="Dark theme" aria-pressed="false"><span></span></button>
-      <p class="rail__meta">Folio 2026</p>
     </div>
   </header>
 
@@ -55,6 +54,10 @@
       <div class="cover__lede">
         <p class="cover__role">Software Engineer @ <a href="https://back2school.io" rel="noopener">Back2School</a></p>
         <p>Backend first: APIs, data and the systems behind them, in Python and TypeScript.</p>
+        <p class="cover__actions">
+          <button class="button" type="button" data-open-form>Write to me</button>
+          <a class="cover__mail" href="mailto:dewoleconde@googlemail.com">dewoleconde@googlemail.com</a>
+        </p>
       </div>
 
       <dl class="cover__facts">
@@ -65,9 +68,6 @@
         <div>
           <dt>Status</dt>
           <dd><span class="dot" aria-hidden="true"></span>Open to new work</dd>
-        </div>
-        <div class="cover__scroll">
-          <a href="#intro">Begin <span aria-hidden="true">↓</span></a>
         </div>
       </dl>
     </section>
@@ -82,15 +82,15 @@
         <ol class="creed">
           <li>
             <span class="creed__rule">Make it make sense.</span>
-            <span class="creed__gloss">Start from how the business actually works. Model the data before the endpoints, name things for what they are, and write the reasoning down so nobody has to guess it later.</span>
+            <span class="creed__gloss">Model the data before the endpoints, and write the reasoning down.</span>
           </li>
           <li>
             <span class="creed__rule">Make it work.</span>
-            <span class="creed__gloss">Tests before trust. Behaviour that holds up with real users and real edge cases, and runs the same on every machine.</span>
+            <span class="creed__gloss">Tests before trust, and the same behaviour on every machine.</span>
           </li>
           <li>
             <span class="creed__rule"><i>Give it character.</i></span>
-            <span class="creed__gloss">Decide things on purpose, down to the details, so the result feels considered rather than assembled from defaults.</span>
+            <span class="creed__gloss">Decide the details on purpose instead of taking the defaults.</span>
           </li>
         </ol>
         <div class="intro__cols">
@@ -101,32 +101,21 @@
           </figure>
           -->
           <p>
-            I’m Adewole, a software engineer working mostly on the backend: REST and
-            GraphQL APIs, relational schemas, authentication, and the test suites
-            around them. I like knowing how things work, and I build so the next
-            person can know too.
-          </p>
-          <p>
-            I came to software from quality assurance, and it shows. I write the
-            tests, document the system, and would rather explain a trade-off than
-            hide it. I also care how the result looks and feels, and I take on
-            independent work for clients alongside my main role.
+            I’m Adewole, a backend engineer: REST and GraphQL APIs, relational
+            schemas, authentication and the tests around them. I came to software
+            from quality assurance, so I write the tests, document the system and
+            explain the trade-offs.
           </p>
         </div>
         <section class="now" aria-labelledby="now-title">
           <h3 class="now__title" id="now-title">Currently</h3>
           <dl>
-            <div><dt>Working</dt><dd>Backend Developer at Back2School, Berlin</dd></div>
             <div><dt>Building</dt><dd>Client software with Mechanic Labs, the studio I co-founded</dd></div>
             <div><dt>Stack</dt><dd>Python and TypeScript, NestJS and FastAPI, PostgreSQL</dd></div>
             <div><dt>Open to</dt><dd>Backend roles and client projects</dd></div>
           </dl>
         </section>
         <dl class="figures">
-          <div>
-            <dd>90%+</dd>
-            <dt>Automated test coverage on critical backend services at Back2School</dt>
-          </div>
           <div>
             <dd>15 → 3%</dd>
             <dt>Product defect rate, brought down as a quality assurance analyst</dt>
@@ -209,7 +198,7 @@
     </section>
 
     <!-- ───────────── III · Practice ───────────── -->
-    <section class="chapter" id="practice">
+    <section class="chapter chapter--open" id="practice">
       <header class="chapter__head">
         <p class="chapter__no">Chapter III</p>
         <h2 class="chapter__label">Practice</h2>
@@ -242,7 +231,7 @@
     </section>
 
     <!-- ───────────── IV · Experience ───────────── -->
-    <section class="chapter" id="experience">
+    <section class="chapter chapter--well" id="experience">
       <header class="chapter__head">
         <p class="chapter__no">Chapter IV</p>
         <h2 class="chapter__label">Experience</h2>
@@ -264,7 +253,7 @@
     </section>
 
     <!-- ───────────── V · Education ───────────── -->
-    <section class="chapter" id="education">
+    <section class="chapter chapter--well" id="education">
       <header class="chapter__head">
         <p class="chapter__no">Chapter V</p>
         <h2 class="chapter__label">Education &amp; certification</h2>
@@ -292,7 +281,7 @@
       </header>
       <div class="chapter__body">
         <p class="colophon__ask">Have something that needs building properly?</p>
-        <button class="colophon__open" id="open-form" type="button">Write to me</button>
+        <button class="colophon__open button" id="open-form" type="button" data-open-form>Write to me</button>
         <ul class="colophon__links">
           <li><a href="mailto:dewoleconde@googlemail.com">Email</a></li>
           <li><a href="https://github.com/phatboislym" rel="noopener">GitHub</a></li>

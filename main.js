@@ -79,16 +79,17 @@ links.forEach((_, id) => {
 
 // 3. Contact form dialog.
 const dialog = document.getElementById("contact-form");
-const opener = document.getElementById("open-form");
-if (dialog && opener && typeof dialog.showModal === "function") {
+// Every "Write to me" button (cover and contact chapter) opens the same dialog.
+const openers = [...document.querySelectorAll("[data-open-form]")];
+if (dialog && openers.length && typeof dialog.showModal === "function") {
   const form = dialog.querySelector("form");
   const status = dialog.querySelector(".form__status");
   const send = dialog.querySelector(".form__send");
 
-  opener.addEventListener("click", () => {
+  openers.forEach((opener) => opener.addEventListener("click", () => {
     status.textContent = "";
     dialog.showModal();
-  });
+  }));
   dialog.querySelector(".form__close").addEventListener("click", () => dialog.close());
   // Click on the backdrop closes it.
   dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
@@ -132,6 +133,6 @@ if (dialog && opener && typeof dialog.showModal === "function") {
       send.disabled = false;
     }
   });
-} else if (opener) {
-  opener.hidden = true; // very old browsers: the Email link still works
+} else {
+  openers.forEach((opener) => { opener.hidden = true; }); // very old browsers: the email links still work
 }
